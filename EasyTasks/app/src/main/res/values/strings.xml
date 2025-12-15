@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Easy Tasks</string>
+    <string name="create_project_title">Create Project</string>
+    <string name="create_task_title">Create Task</string>
+    <string name="login_title">Login</string>
+    <string name="register_title">Register</string>
+    <string name="home_title">Home</string>
+</resources>

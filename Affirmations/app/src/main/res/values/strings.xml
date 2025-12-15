@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Affirmations</string>
+    <string name="affirmation1">Never Give Up</string>
+    <string name="affirmation2">Do what you love</string>
+    <string name="affirmation3">Make something people want</string>
+    <string name="author1">John Cena</string>
+    <string name="author2">Sipho Johannes</string>
+    <string name="author3">Y Combinator</string>
+</resources>
